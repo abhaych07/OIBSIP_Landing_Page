@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEVELOPER LANDING PAGE</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      .part1 {
+        background-image: url(developer.png);
+        min-height: 100%;
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .first {
+        font-size: 20px;
+        padding-left: 10px;
+        font-family: sans-serif;
+      }
+      .intro1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 300px;
+        padding-top: 80px;
+        color: white;
+        gap: 10px;
+        font-size: 40px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .part2 {
+        background-color: black;
+        color: white;
+      }
+      .second {
+        padding: 30px 25%;
+        letter-spacing: 1px;
+        font-size: 40px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .part3 {
+        display: grid;
+        grid-template-columns:repeat(3,1fr);
+        padding: 40px 80px;
+      }
+      .card1 {
+        width: 320px;
+      }
+      .card2 {
+        width: 320px;
+      }
+      .card3 {
+        width: 320px;
+      }
+      .card1 {
+        border-radius: 10px;
+        padding-bottom: 20px;
+        box-shadow: 4px 4px 4px grey;
+      }
+      .card2 {
+        border-radius: 10px;
+        padding-bottom: 20px;
+        box-shadow: 4px 4px 4px grey;
+      }
+      .card3 {
+        border-radius: 10px;
+        box-shadow: 4px 4px 4px grey;
+      }
+      .part4 {
+        display: flex;
+        flex-direction: row;
+      }
+      .green {
+        background-color: rgb(42, 83, 42);
+        color: white;
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-right: 70px;
+        width: 50%;
+        padding-bottom: 60px;
+      }
+      .red {
+        background-color: rgb(101, 13, 13);
+        color: white;
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-right: 130px;
+        width: 50%;
+      }
+      footer {
+        background-color: black;
+        color: white;
+      }
+      .last {
+        padding: 20px 40%;
+      }
+      .card1:hover{
+transform: scale(1.05);
+transition: 0.3s ease-in-out;
+      }
+      .card2:hover{
+transform: scale(1.05);
+transition: 0.3s ease-in-out;
+      }
+      .card3:hover{
+transform: scale(1.05);
+transition: 0.3s ease-in-out;
+      }
+     
+      /* .bottom{       THIS CODE IS FOR MAKING CLICKABLE BUTTON AT BOTTOM.
+        height: 200px;
+        width: 200px;
+        border-radius: 100px;
+        display:flex;
+        margin-left: 1040px;
+        font-size: 30px;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        bottom: 0px;
+        background-color: red;
+        color: white;
+      } */
+       /* @media (minwidth:3400px){
+        .part1{
+          height: 100%;
+          width: 100%;
+        }
+        
+       }
+       @media (min-width:1032px){
+        .part1{
+          height: 100%;
+          width: 100%;
+        }
+       } */
+    </style>
+  </head>
+  <body>
+    <!-- <div class="bottom">    THIS CODE IS FOR MAKING CLICKABLE BUTTON AT BOTTOM.
+        CLICK HERE!
+    </div> -->
+    <section class="part1">
+      <div class="intro1">
+        <span><b>Hi,</b><span class="first">I am Rockstar</span></span>
+        <b>FULL STACK DEVELOPER</b>
+      </div>
+    </section>
+    <section class="part2">
+      <div class="second">WORK , I CAN DO FOR <b>YOU</b></div>
+    </section>
+    <section class="part3">
+      <div class="card1">
+        <div class="upper1">
+          <img src="web.png" alt="" />
+        </div>
+        <div class="lower1">
+          <h3>Web Development</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Voluptatibus dolores, suscipit iste repellat incidunt explicabo,
+            odio delectus Lorem ipsum dolor sit amet consectetur adipisicing
+            elit. Incidunt sit dolorem eos fugit aut laborum quasi,
+          </p>
+        </div>
+      </div>
+      <div class="card2">
+        <div class="upper2">
+          <img src="mobile.png" alt="" />
+        </div>
+        <div class="lower2">
+          <h3>App Development</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi
+            sunt distinctio iusto porro? Repellat ducimus numquam Lorem ipsum
+            dolor sit amet, consectetur adipisicing elit. Nobis qui dignissimos
+            quia voluptatem ex quam sed
+          </p>
+        </div>
+      </div>
+      <div class="card3">
+        <div class="upper3">
+          <img src="uiux.png" alt="" />
+        </div>
+        <div class="lower3">
+          <h3>UI/UX</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+            perspiciatis voluptates, adipisci id ipsum Lorem ipsum dolor, sit
+            amet consectetur adipisicing elit. Repellat veritatis consectetur
+            veniam aliquam beatae nobis alias
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="part4">
+      <div class="green">
+        <h2>Contact Me</h2>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+          Reprehenderit, tenetur!
+        </p>
+        <p>nothing@nothing</p>
+      </div>
+      <div class="red">
+        <h2>About Me</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. In,
+          repudiandae?
+        </p>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum,
+          delectus.
+        </p>
+      </div>
+    </section>
+    <footer>
+      <div class="last">PROJECT BY THE ROCKSTAR</div>
+    </footer>
+  </body>
+</html>
